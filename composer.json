@@ -37,9 +37,7 @@
     "lint:test": "pint --test",
     "stan": "phpstan analyse --memory-limit=512M",
     "test": "pest",
-    "test:ci": "pest --compact",
-    "test:coverage": "pest --coverage",
-    "test:coverage:html": "pest --coverage --coverage-html=coverage"
+    "test:ci": "pest --compact"
   },
   "extra": {
     "laravel": {
