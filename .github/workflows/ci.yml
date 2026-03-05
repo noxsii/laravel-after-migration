@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php: [ "8.5" ]
+        php: [ "8.4" ]
 
     steps:
       - name: Checkout
@@ -71,7 +71,7 @@ jobs:
       - name: Setup PHP with Xdebug
         uses: shivammathur/setup-php@v2
         with:
-          php-version: "8.5"
+          php-version: "8.4"
           tools: composer:v2
           coverage: xdebug
 
@@ -83,9 +83,9 @@ jobs:
         uses: actions/cache@v5
         with:
           path: ${{ steps.composer-cache.outputs.dir }}
-          key: ${{ runner.os }}-php8.5-composer-${{ hashFiles('**/composer.lock') }}
+          key: ${{ runner.os }}-php8.4-composer-${{ hashFiles('**/composer.lock') }}
           restore-keys: |
-            ${{ runner.os }}-php8.5-composer-
+            ${{ runner.os }}-php8.4-composer-
 
       - name: Install dependencies
         run: composer install --no-interaction --no-progress --prefer-dist
