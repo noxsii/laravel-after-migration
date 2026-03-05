@@ -3,6 +3,7 @@
   "description": "Run one-time hooks after a migration has been executed.",
   "type": "library",
   "homepage": "https://github.com/noxsii/laravel-after-migration",
+  keywords: ["laravel", "migration", "hooks", "after-migration", "database"],
   "authors": [
     {
       "name": "Dennis Schirra",
