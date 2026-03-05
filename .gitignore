@@ -1,0 +1,35 @@
+# Dependencies
+/vendor/
+# Composer
+composer.lock
+# PHP
+*.log
+.phpunit.result.cache
+.php-cs-fixer.cache
+
+# Testing
+/coverage/
+/.phpunit.cache/
+.phpunit.result.cache
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Package specific
+*.phar
+
+# PHPStan
+.phpstan/
+.phpstan-cache
+
+# Pint
+.pint/
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
